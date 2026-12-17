@@ -1,0 +1,25 @@
+# Big Data Processing
+pyspark==3.5.6
+delta-spark==3.3.2
+
+# Data Processing
+pandas
+pyarrow
+
+# Azure Authentication and Storage
+azure-identity
+azure-storage-file-datalake
+
+# Later coursework phases
+azure-eventhub
+azure-functions
+azure-cosmos
+azure-kusto-data
+azure-kusto-ingest
+
+# Dashboard
+streamlit
+plotly
+
+# Machine Learning
+scikit-learn
